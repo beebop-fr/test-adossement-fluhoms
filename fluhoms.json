@@ -1,0 +1,26 @@
+{
+  "branch": "fluhoms/recette-adossement",
+  "connexions": [],
+  "contentHash": "e2a2f79a95313ee4480a4671bc457adf2055090873f899ba84f933dda10a130e",
+  "depot": "022b9003-c66d-4367-854d-2b64eb9588a9",
+  "environnements": [
+    {
+      "file": "environnements/default.81ca092b.env.json",
+      "name": "default",
+      "uuid": "81ca092b-46b1-4539-a3de-3a29e60d6f9b"
+    }
+  ],
+  "flux": [
+    {
+      "file": "flux/nouveau-pipeline.72b25837.flow.json",
+      "folderPath": "",
+      "name": "Nouveau pipeline",
+      "type": "DATA",
+      "uuid": "72b25837-7046-4a0c-997d-76b8e2e3f9d9",
+      "version": "0.0.1"
+    }
+  ],
+  "lock": [],
+  "schema": 1,
+  "variables": []
+}

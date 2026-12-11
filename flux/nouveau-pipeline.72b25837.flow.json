@@ -1,0 +1,96 @@
+{
+  "components": {
+    "brick_display": {
+      "component": "transform/t_display",
+      "componentVersion": "1.0.0",
+      "groupUuid": "g1",
+      "id": "brick_display",
+      "parameters": {
+        "_ui": {
+          "label": "affichage",
+          "position": {
+            "x": 420,
+            "y": 120
+          }
+        },
+        "display_mode": "table",
+        "max_rows": 10,
+        "title": "Aperçu"
+      }
+    },
+    "brick_fixed": {
+      "component": "extract/e_fixed_data",
+      "componentVersion": "1.0.0",
+      "groupUuid": "g1",
+      "id": "brick_fixed",
+      "parameters": {
+        "_ui": {
+          "label": "donnees_test",
+          "position": {
+            "x": 80,
+            "y": 120
+          }
+        },
+        "columns": [
+          {
+            "name": "ID",
+            "type": "integer"
+          },
+          {
+            "name": "LIBELLE",
+            "type": "string"
+          }
+        ],
+        "mode": "table",
+        "rows": [
+          [
+            "1",
+            "toto"
+          ],
+          [
+            "2",
+            "tata"
+          ],
+          [
+            "3",
+            "titi"
+          ]
+        ],
+        "saisie": "fql"
+      }
+    }
+  },
+  "description": null,
+  "eltConnectionUuid": null,
+  "executionMode": "ETL",
+  "folderPath": "",
+  "groups": {
+    "g1": {
+      "_ui": {
+        "position": {
+          "x": 0,
+          "y": 0
+        }
+      },
+      "label": "Main",
+      "uuid": "g1"
+    }
+  },
+  "kind": "flow",
+  "links": {
+    "brick_fixed_out_brick_display_in": {
+      "from": [
+        "brick_fixed",
+        "out"
+      ],
+      "to": [
+        "brick_display",
+        "in"
+      ]
+    }
+  },
+  "name": "Nouveau pipeline",
+  "schema": 1,
+  "type": "DATA",
+  "uuid": "72b25837-7046-4a0c-997d-76b8e2e3f9d9"
+}
