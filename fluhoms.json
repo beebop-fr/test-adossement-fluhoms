@@ -1,7 +1,7 @@
 {
   "branch": "fluhoms/recette-adossement-2",
   "connexions": [],
-  "contentHash": "bcfffdda2b2d9dbf2e1f375e5c57e44dc08cc29dfa1b12980f48bbcdc83acab4",
+  "contentHash": "b7573242485a6348c87adcbee57d9677741d1a8f548cddaf22d136905789c9e5",
   "depot": "b381ee3c-c28d-4ce3-a199-833541d3b483",
   "environnements": [
     {
@@ -17,7 +17,7 @@
       "name": "Nouveau pipeline",
       "type": "DATA",
       "uuid": "40b41b4b-fc9a-4a7b-8b56-abff15a18409",
-      "version": "0.0.1"
+      "version": "0.0.2"
     }
   ],
   "lock": [],

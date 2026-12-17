@@ -5,16 +5,28 @@
       "componentVersion": "1.0.0",
       "groupUuid": "g1",
       "id": "brick_display",
+      "inputSchema": {},
+      "outputColumnOrder": [],
+      "outputSchema": {},
       "parameters": {
         "_ui": {
+          "cell": {
+            "col": 1,
+            "row": 0
+          },
           "label": "affichage",
           "position": {
-            "x": 420,
-            "y": 120
+            "x": 368,
+            "y": 40
           }
         },
+        "column_order": [],
+        "columns": [],
         "display_mode": "table",
-        "max_rows": 10,
+        "max_rows": 20,
+        "show_dtypes": false,
+        "show_stats": true,
+        "sort_order": "asc",
         "title": "Aperçu"
       }
     },
@@ -25,10 +37,14 @@
       "id": "brick_fixed",
       "parameters": {
         "_ui": {
+          "cell": {
+            "col": 0,
+            "row": 0
+          },
           "label": "donnees_test",
           "position": {
-            "x": 80,
-            "y": 120
+            "x": 16,
+            "y": 40
           }
         },
         "columns": [
@@ -67,21 +83,24 @@
   "groups": {
     "g1": {
       "_ui": {
+        "collapsed": false,
         "position": {
           "x": 0,
           "y": 0
         }
       },
+      "disabled": false,
       "label": "Main",
+      "next": [],
       "uuid": "g1"
     }
   },
   "kind": "flow",
   "links": {
-    "brick_fixed_out_brick_display_in": {
+    "brick_fixed_out-1_brick_display_in": {
       "from": [
         "brick_fixed",
-        "out"
+        "out-1"
       ],
       "to": [
         "brick_display",
