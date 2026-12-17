@@ -1,7 +1,7 @@
 {
   "branch": "main",
   "connexions": [],
-  "contentHash": "ba28cb10e04cacec32381b5dcc28772cb06122da1293962faa3a9ff1ca8b37c5",
+  "contentHash": "be5a6f2cb6207f78a36e93c56c9c3effeeb2fc4a02ca2c9eda9545efb2c277f3",
   "depot": "266eae32-3f57-4bc2-b99e-23667953ab82",
   "environnements": [
     {
@@ -17,7 +17,7 @@
       "name": "Nouveau pipeline",
       "type": "DATA",
       "uuid": "02e3e6be-76a7-441b-98c8-73afe0ec77a9",
-      "version": "0.0.1"
+      "version": "0.0.2"
     }
   ],
   "lock": [],
