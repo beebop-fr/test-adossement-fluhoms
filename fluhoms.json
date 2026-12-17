@@ -1,0 +1,26 @@
+{
+  "branch": "main",
+  "connexions": [],
+  "contentHash": "ba28cb10e04cacec32381b5dcc28772cb06122da1293962faa3a9ff1ca8b37c5",
+  "depot": "266eae32-3f57-4bc2-b99e-23667953ab82",
+  "environnements": [
+    {
+      "file": "environnements/default.3ebc824d.env.json",
+      "name": "default",
+      "uuid": "3ebc824d-49ce-46aa-bc34-e6ceb2c794d9"
+    }
+  ],
+  "flux": [
+    {
+      "file": "flux/nouveau-pipeline.02e3e6be.flow.json",
+      "folderPath": "",
+      "name": "Nouveau pipeline",
+      "type": "DATA",
+      "uuid": "02e3e6be-76a7-441b-98c8-73afe0ec77a9",
+      "version": "0.0.1"
+    }
+  ],
+  "lock": [],
+  "schema": 1,
+  "variables": []
+}
