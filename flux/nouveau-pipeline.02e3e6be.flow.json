@@ -23,7 +23,7 @@
         "column_order": [],
         "columns": [],
         "display_mode": "table",
-        "max_rows": 20,
+        "max_rows": 30,
         "show_dtypes": false,
         "show_stats": true,
         "sort_order": "asc",
@@ -111,5 +111,5 @@
   "name": "Nouveau pipeline",
   "schema": 1,
   "type": "DATA",
-  "uuid": "40b41b4b-fc9a-4a7b-8b56-abff15a18409"
+  "uuid": "02e3e6be-76a7-441b-98c8-73afe0ec77a9"
 }
