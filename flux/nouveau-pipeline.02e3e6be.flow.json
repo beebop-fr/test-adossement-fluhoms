@@ -5,9 +5,30 @@
       "componentVersion": "1.0.0",
       "groupUuid": "g1",
       "id": "brick_display",
-      "inputSchema": {},
-      "outputColumnOrder": [],
-      "outputSchema": {},
+      "inputSchema": {
+        "ID": {
+          "key": "ID",
+          "type": "integer"
+        },
+        "LIBELLE": {
+          "key": "LIBELLE",
+          "type": "string"
+        }
+      },
+      "outputColumnOrder": [
+        "ID",
+        "LIBELLE"
+      ],
+      "outputSchema": {
+        "ID": {
+          "key": "ID",
+          "type": "integer"
+        },
+        "LIBELLE": {
+          "key": "LIBELLE",
+          "type": "string"
+        }
+      },
       "parameters": {
         "_ui": {
           "cell": {
@@ -35,6 +56,21 @@
       "componentVersion": "1.0.0",
       "groupUuid": "g1",
       "id": "brick_fixed",
+      "inputSchema": {},
+      "outputColumnOrder": [
+        "ID",
+        "LIBELLE"
+      ],
+      "outputSchema": {
+        "ID": {
+          "key": "ID",
+          "type": "integer"
+        },
+        "LIBELLE": {
+          "key": "LIBELLE",
+          "type": "string"
+        }
+      },
       "parameters": {
         "_ui": {
           "cell": {
@@ -49,10 +85,12 @@
         },
         "columns": [
           {
+            "kind": "value",
             "name": "ID",
             "type": "integer"
           },
           {
+            "kind": "value",
             "name": "LIBELLE",
             "type": "string"
           }
@@ -70,6 +108,10 @@
           [
             "3",
             "titi"
+          ],
+          [
+            "4",
+            "tutu"
           ]
         ],
         "saisie": "fql"
