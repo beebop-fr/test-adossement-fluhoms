@@ -44,7 +44,7 @@
         "column_order": [],
         "columns": [],
         "display_mode": "table",
-        "max_rows": 40,
+        "max_rows": 50,
         "show_dtypes": false,
         "show_stats": true,
         "sort_order": "asc",
