@@ -1,0 +1,14 @@
+{
+  "components": {},
+  "description": null,
+  "eltConnectionUuid": null,
+  "executionMode": "ETL",
+  "folderPath": "",
+  "groups": {},
+  "kind": "flow",
+  "links": {},
+  "name": "Recette reprise",
+  "schema": 1,
+  "type": "DATA",
+  "uuid": "3b29e301-f88b-42ef-ad08-154d3280d008"
+}

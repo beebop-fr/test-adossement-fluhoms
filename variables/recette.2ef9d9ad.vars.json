@@ -1,0 +1,17 @@
+{
+  "connectionType": null,
+  "description": null,
+  "folderPath": "",
+  "kind": "variable-group",
+  "name": "recette",
+  "parameters": [
+    {
+      "dataType": "string",
+      "description": null,
+      "name": "RECETTE_REPRISE",
+      "secret": false
+    }
+  ],
+  "schema": 1,
+  "uuid": "2ef9d9ad-c83b-4b42-8e79-d23e1387692c"
+}
